@@ -5,4 +5,4 @@ RUN go mod download
 COPY . .
 RUN go build -o student-api .
 EXPOSE 8080
-CMD ["student-api"]
+CMD ["./student-api"]
